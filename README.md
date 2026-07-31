@@ -1,0 +1,2 @@
+# Design-and-Fabrication-for-Solar-Dryer-for-Vegetables-and-Fruits-
+The project was completed as diploma mechanical engineering project. The aim of the project to design and fabricate a cabinet type solar dryer for drying vegetables and fruits efficiently using renewable solar energy. The dryer reduces moisture content, improve drying efficiency and helps in preserving food quality. The system is eco-friendly. 
